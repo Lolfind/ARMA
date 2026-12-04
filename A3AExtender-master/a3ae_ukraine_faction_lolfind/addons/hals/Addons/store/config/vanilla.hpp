@@ -104,14 +104,35 @@
 			displayName = "Ukrainian utility items";
 			picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\compass_ca.paa";
 
+			// GPS
 			ITEM(ItemGPS, 100, NN_STOCK);
-
 			ITEM(I_UavTerminal, 300, NN_STOCK);
 			
+			// night vision goggles
 			ITEM(iteamtgopro2, 150, NN_STOCK);
 			ITEM(MMM_UA_L3PVS14_W_cup_Kaska1M, 4800, NN_STOCK);
 			ITEM(MMM_UA_PVS7_Kaska1M, 1200, NN_STOCK);
 			ITEM(MMM_UA_AGMPVS14_cup_Kaska1M, 3000, NN_STOCK);
+
+			// portable jammers
+			ITEM(Item_Chuyka, 1200, 10);
+			ITEM(EWDJ_BatteryD, 150, 100);
+			ITEM(EWDJ_Handheld, 3000, 5);
+
+			// modular jammers
+			ITEM(EWDJ_GroundJammerKit, 4000, 1);
+			ITEM(EWDJ_AntennaStandard, 1000, 2);
+			ITEM(EWDJ_YagiKit, 2200, 1);
+			ITEM(EWDJ_GeneratorKit, 1500, 5);
+			ITEM(EWDJ_SolarKit, 2200, 2);
+			ITEM(EWDJ_CablePower, 250, 50);
+			ITEM(EWDJ_CableAntenna, 250, 50);
+
+			// HADS jammer
+			ITEM(EWDJ_HADS_FrameKit, 3000, 1);
+			ITEM(EWDJ_HADS_HeadKit, 5000, 1);
+			ITEM(EWDJ_HADS_PanelKit, 4500, 1);
+			ITEM(EWDJ_HADS_Tablet, 1500, 1);
 
 			class ACE_UAVBattery {
 				price = 50;
@@ -234,13 +255,16 @@
 			ITEM(ItemMavic3, 5000, 5);
 
 			// fpv drones
-			ITEM(I_UAFPV_AT_Bag, 500, 10);
-			ITEM(I_UAFPV_AP_Bag, 700, 10);
+			ITEM(I_UAFPV_AT_Bag, 500, 15);
+			ITEM(I_UAFPV_AP_Bag, 700, 15);
 			ITEM(I_UAFPV_RKG_Bag, 700, 5);
 			ITEM(I_UAFPV_AT_TI_Bag, 1500, 5);
 
-			ITEM(I_KVN_AP_Bag, 700, 10);
-			ITEM(I_KVN_AT_Bag, 500, 10);
+			ITEM(I_KVN_AP_Bag, 700, 15);
+			ITEM(I_KVN_AT_Bag, 500, 15);
+
+			ITEM(Item_P1Sun, 500, 10);
+			ITEM(Item_P1Sun_LONG, 1000, 10);
 
 			// termal drones
 			ITEM(I_KVN_AP_TI_Bag, 1700, 5);	
